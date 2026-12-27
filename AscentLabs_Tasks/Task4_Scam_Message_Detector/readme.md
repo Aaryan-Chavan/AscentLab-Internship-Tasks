@@ -33,10 +33,6 @@ The top scam clues learned by Logistic Regression were `link`, `call`, `rs`, `tx
 * The 13 safe messages flagged as scam were mostly very short texts that happened to use common spam words like "free", "stop", or "update" (for example, "Can... I'm free..." and "Yup next stop.").
 * On 5 new messages I wrote myself, the model got all 5 right: it caught the fake SBI KYC link, KBC lucky draw, and customs parcel fee texts, while keeping a real HDFC Bank UPI OTP and a casual friend text as safe.
 
-## Limits
-
-The model only looks at raw text from this dataset. It does not check sender IDs or live links, so newer scam templates or regional/Hinglish messages not seen in training could still slip through.
-
 ## Tools Used
 
 * Python 3
